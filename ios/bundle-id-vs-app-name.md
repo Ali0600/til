@@ -6,9 +6,12 @@ identify the app. You can edit it freely until the app's first upload to App Sto
 Connect; after that it's locked to that app record forever (a new ID = a new app,
 losing the old listing's testers/history).
 
-**Why it came up:** Setting up the grocery-helper TestFlight build — picked a
-name-free reverse-DNS id, `com.groceryhelper.app`. It's internal (users never see
-it), so it doesn't need to match the display name and survives any rename.
+**Why it came up:** Setting up the grocery-helper TestFlight build. `com.groceryhelper.app`
+turned out to be **taken** (bundle IDs are globally unique across *all* Apple
+accounts, not just yours), so Apple rejected it at build setup — switched to a more
+distinctive `com.groceryhelper.berlin`. It's internal (users never see it), so it
+needn't match the display name and survives any rename.
 
-**Takeaway:** Pick a name-independent bundle ID *before* the first upload; rename the
-app as often as you like afterward.
+**Takeaway:** Pick a name-independent, **globally unique** bundle ID before the first
+upload — generic `com.x.app` ids are often already registered; add a distinctive
+segment. Rename the app as often as you like afterward.
