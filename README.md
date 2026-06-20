@@ -17,16 +17,23 @@ general enough to reuse across projects.
 ## Deployment & infra
 - [Infrastructure as Code (IaC)](deployment/infrastructure-as-code.md)
 - [Choosing a host, and why HTTPS needs a domain](deployment/choosing-a-host-and-https.md)
+- [Free-tier PaaS: cold starts + ephemeral disk](deployment/free-tier-paas-cold-starts-and-ephemeral-disk.md)
 
 ## Web
 - [CORS is a browser rule](web/cors-is-a-browser-rule.md)
+- [Additive API changes are forward-compatible](web/additive-api-changes-are-forward-compatible.md)
+- [Client-side faceted filtering](web/client-side-faceted-filtering.md)
 
 ## iOS / mobile
 - [Bundle ID vs app name](ios/bundle-id-vs-app-name.md)
 - [EAS Build → TestFlight](ios/eas-build-to-testflight.md)
 
+## Claude Code
+- [Custom slash commands](claude-code/custom-slash-commands.md)
+- [Hooks (and what PreCompact can/can't do)](claude-code/hooks.md)
+
 ---
 
-**8 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
+**13 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
 — a Berlin grocery-deal app (FastAPI backend + Expo app, deployed to Render +
 TestFlight).
