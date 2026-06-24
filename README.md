@@ -23,6 +23,10 @@ general enough to reuse across projects.
 - [CORS is a browser rule](web/cors-is-a-browser-rule.md)
 - [Additive API changes are forward-compatible](web/additive-api-changes-are-forward-compatible.md)
 - [Client-side faceted filtering](web/client-side-faceted-filtering.md)
+- [IP-based geolocation personalization (and how to pin it)](web/ip-geolocation-personalization.md)
+
+## Debugging
+- [Cross-environment data parity](debugging/cross-environment-parity.md)
 
 ## iOS / mobile
 - [Bundle ID vs app name](ios/bundle-id-vs-app-name.md)
@@ -34,6 +38,6 @@ general enough to reuse across projects.
 
 ---
 
-**13 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
+**15 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
 — a Berlin grocery-deal app (FastAPI backend + Expo app, deployed to Render +
 TestFlight).
