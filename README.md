@@ -14,19 +14,31 @@ general enough to reuse across projects.
 - [Docker build context](docker/build-context.md)
 - [Bind your server to the `$PORT` env var](docker/bind-to-the-port-env-var.md)
 
+## Node.js
+- [Curate the env you pass to a spawned subprocess](node/subprocess-env-hygiene.md)
+
 ## Deployment & infra
 - [Infrastructure as Code (IaC)](deployment/infrastructure-as-code.md)
 - [Choosing a host, and why HTTPS needs a domain](deployment/choosing-a-host-and-https.md)
 - [Free-tier PaaS: cold starts + ephemeral disk](deployment/free-tier-paas-cold-starts-and-ephemeral-disk.md)
+
+## Databases
+- [Backing up a SQLite DB in WAL mode needs more than `cp`](databases/sqlite-wal-backups.md)
 
 ## Web
 - [CORS is a browser rule](web/cors-is-a-browser-rule.md)
 - [Additive API changes are forward-compatible](web/additive-api-changes-are-forward-compatible.md)
 - [Client-side faceted filtering](web/client-side-faceted-filtering.md)
 - [IP-based geolocation personalization (and how to pin it)](web/ip-geolocation-personalization.md)
+- [Stream progress for long requests with NDJSON](web/stream-progress-with-ndjson.md)
 
 ## Debugging
 - [Cross-environment data parity](debugging/cross-environment-parity.md)
+- [Kill dev servers by port, not `pkill -f`](debugging/kill-servers-by-port.md)
+
+## Architecture & patterns
+- [Event-driven capture should be opt-in](architecture/opt-in-event-capture.md)
+- [Matching LLM output to records: containment vs Jaccard](architecture/fuzzy-matching-llm-output.md)
 
 ## iOS / mobile
 - [Bundle ID vs app name](ios/bundle-id-vs-app-name.md)
@@ -38,6 +50,7 @@ general enough to reuse across projects.
 
 ---
 
-**15 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
-— a Berlin grocery-deal app (FastAPI backend + Expo app, deployed to Render +
-TestFlight).
+**21 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
+(a Berlin grocery-deal app — FastAPI + Expo, deployed to Render + TestFlight) and
+[ai-project-dashboard](https://github.com/Ali0600/ai-project-dashboard) (a Next.js + SQLite
+tool that turns Claude Code conversations into Kanban boards).
