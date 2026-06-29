@@ -22,6 +22,10 @@ general enough to reuse across projects.
 - [Choosing a host, and why HTTPS needs a domain](deployment/choosing-a-host-and-https.md)
 - [Free-tier PaaS: cold starts + ephemeral disk](deployment/free-tier-paas-cold-starts-and-ephemeral-disk.md)
 
+## CI/CD
+- [Gate every production-publish on CI (`workflow_run`)](ci-cd/gate-publish-on-ci-with-workflow-run.md)
+- [Branch protection as rulesets: hard rules + a soft gate with bypass](ci-cd/branch-protection-rulesets.md)
+
 ## Databases
 - [Backing up a SQLite DB in WAL mode needs more than `cp`](databases/sqlite-wal-backups.md)
 
@@ -50,7 +54,7 @@ general enough to reuse across projects.
 
 ---
 
-**21 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
+**23 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
 (a Berlin grocery-deal app — FastAPI + Expo, deployed to Render + TestFlight) and
 [ai-project-dashboard](https://github.com/Ali0600/ai-project-dashboard) (a Next.js + SQLite
 tool that turns Claude Code conversations into Kanban boards).
