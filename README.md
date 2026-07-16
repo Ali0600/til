@@ -26,6 +26,12 @@ general enough to reuse across projects.
 - [Gate every production-publish on CI (`workflow_run`)](ci-cd/gate-publish-on-ci-with-workflow-run.md)
 - [Branch protection as rulesets: hard rules + a soft gate with bypass](ci-cd/branch-protection-rulesets.md)
 
+## Tools
+*What it's for, when to reach for it (and when not), and the honest trade-offs.*
+- [Lighthouse is a lab score, not a verdict](tools/lighthouse-ci.md)
+- [End-to-end tests: few, critical, and pointed at a real build (Playwright)](tools/playwright-e2e.md)
+- [Sentry: the DSN is write-only ingest, and error tracking ≠ uptime](tools/sentry-error-monitoring.md)
+
 ## Databases
 - [Backing up a SQLite DB in WAL mode needs more than `cp`](databases/sqlite-wal-backups.md)
 
@@ -54,7 +60,9 @@ general enough to reuse across projects.
 
 ---
 
-**23 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
-(a Berlin grocery-deal app — FastAPI + Expo, deployed to Render + TestFlight) and
+**26 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
+(a Berlin grocery-deal app — FastAPI + Expo, deployed to Render + TestFlight),
 [ai-project-dashboard](https://github.com/Ali0600/ai-project-dashboard) (a Next.js + SQLite
-tool that turns Claude Code conversations into Kanban boards).
+tool that turns Claude Code conversations into Kanban boards), and
+[nutridex](https://github.com/Ali0600/nutridex) (a science-backed nutrition database —
+Next.js + content-in-git, deployed on Vercel).
