@@ -49,6 +49,7 @@ general enough to reuse across projects.
 ## Architecture & patterns
 - [Event-driven capture should be opt-in](architecture/opt-in-event-capture.md)
 - [Matching LLM output to records: containment vs Jaccard](architecture/fuzzy-matching-llm-output.md)
+- [Program to an interface, and new backends plug in for free](architecture/program-to-an-interface.md)
 
 ## iOS / mobile
 - [Bundle ID vs app name](ios/bundle-id-vs-app-name.md)
@@ -60,9 +61,11 @@ general enough to reuse across projects.
 
 ---
 
-**26 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
+**27 entries.** Seeded from [grocery-helper](https://github.com/Ali0600/grocery-helper)
 (a Berlin grocery-deal app — FastAPI + Expo, deployed to Render + TestFlight),
 [ai-project-dashboard](https://github.com/Ali0600/ai-project-dashboard) (a Next.js + SQLite
-tool that turns Claude Code conversations into Kanban boards), and
+tool that turns Claude Code conversations into Kanban boards),
 [nutridex](https://github.com/Ali0600/nutridex) (a science-backed nutrition database —
-Next.js + content-in-git, deployed on Vercel).
+Next.js + content-in-git, deployed on Vercel), and
+[waystone](https://github.com/Ali0600/waystone) (a Three.js browser exploration RPG,
+deployed to GitHub Pages).
